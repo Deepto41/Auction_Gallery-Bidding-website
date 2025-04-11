@@ -1,0 +1,65 @@
+[
+    {
+      "id": "1",
+      "title": "Vintage Leica M3 Camera",
+      "description": "Classic 35mm rangefinder camera from the 1950s, beloved by collectors and photography enthusiasts.",
+      "currentBidPrice": "$2,850",
+      "timeLeft": "2 Days left",
+      "bidsCount": "12",
+      "image": "https://i.ibb.co.com/tMs5WhtG/Bid1-min.png"
+    },
+    {
+      "id":"2",
+      "title": "1965 Gibson SG Standard Electric Guitar",
+      "description": "Iconic electric guitar with a rich history, featuring original parts and vintage cherry finish.",
+      "currentBidPrice": "$2,850",
+      "timeLeft": "2 Days left",
+      "bidsCount": "12",
+      "image": "https://i.ibb.co.com/Xx7cgpVj/Bid2-min.png"
+    },
+    {
+      "id": "3",
+      "title": "Original Apple Macintosh 128K (1984)",
+      "description": "A piece of computing history—Apple’s first mass-market personal computer with the classic all-in-one design.",
+      "currentBidPrice": "$2,850",
+      "timeLeft": "2 Days left",
+      "bidsCount": "12",
+      "image": "https://i.ibb.co.com/pr69F4MF/Bid3-min.png"
+    },
+    {
+      "id": "4",
+      "title": "Rolex Submariner 16610",
+      "description": "Legendary dive watch with black dial and bezel, in excellent condition with original box and papers.",
+      "currentBidPrice": "$2,850",
+      "timeLeft": "2 Days left",
+      "bidsCount":"12",
+      "image": "https://i.ibb.co.com/Vs5kj2h/Bid4-min.png"
+    },
+    {
+      "id": "5",
+      "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+      "description": "Rare first edition with original cover art, a cornerstone for any serious literature collector.",
+      "currentBidPrice": "$2,850",
+      "timeLeft":"2 Days left",
+      "bidsCount": "12",
+      "image": "https://i.ibb.co.com/m7c46hp/Bid6-min.png"
+    },
+    {
+      "id": "6",
+      "title": "Mid-Century Modern Eames Lounge Chair",
+      "description": "Authentic Eames lounge chair and ottoman in walnut and black leather—design icon from the 1950s.",
+      "currentBidPrice": "$2,850",
+      "timeLeft": "2 Days left",
+      "bidsCount":"12",
+      "image": "https://i.ibb.co.com/gMDkPn83/Bid5-min.png"
+    },
+    {
+      "id": "7",
+      "title": "Banksy Original Screen Print",
+      "description": "Original signed screen print by the elusive street artist Banksy, complete with certificate of authenticity.",
+      "currentBidPrice": "$2,850",
+      "timeLeft": "2 Days left",
+      "bidsCount":"12",
+      "image": "https://i.ibb.co.com/60v9qsGX/Bid7-min.png"
+    }
+  ]
