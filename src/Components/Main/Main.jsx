@@ -2,7 +2,7 @@ import React, { use, useState } from 'react';
 import { CiHeart } from "react-icons/ci";
 import { IoMdHeartEmpty } from "react-icons/io";
 import Bookmarked from '../Bookmarked/Bookmarked';
-import { toast } from 'react-toastify';
+
 
 
 
