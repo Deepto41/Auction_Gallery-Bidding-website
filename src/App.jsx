@@ -26,9 +26,9 @@ function App() {
     <>
   <Header></Header>
   <Banner></Banner>
-  <Suspense fallback={<h3>loading....</h3>}>
+  {/* <Suspense fallback={<h3>loading....</h3>}>
   <Main fetchData={fetchData} ></Main>
-  </Suspense>
+  </Suspense> */}
   <Footer></Footer>
   
  
