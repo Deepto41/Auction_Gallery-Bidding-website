@@ -16,7 +16,7 @@ const Main = ({fetchData}) => {
     const [bookmarked,setBookmarked]=useState([])
     const handleBookmark=(row)=>{
        setBookmarked([...bookmarked,row]);
-       clearBookmark(id);
+       clearBookmark();
       
     }
 
